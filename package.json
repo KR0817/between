@@ -1,7 +1,7 @@
 {
   "name": "between-pair-chat",
   "version": "0.2.0",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "engines": {
     "node": ">=22.13.0"

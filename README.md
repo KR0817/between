@@ -40,5 +40,9 @@ Apply all committed SQL migrations in order to a fresh local D1 before running t
 
 Configure runtime `OPERATOR_EMAIL` to the email of the trusted hosting-platform account that will administer the service. Configure a random, at least 32-character `MAINTENANCE_TOKEN` as a secret. Configure the same token as the repository Actions secret and the public origin as the Actions variable `SITE_ORIGIN`. The workflow has no repository write permissions and never prints secrets or server response bodies. Dispatch it once and verify success before accepting traffic.
 
-The source distribution omits the original Site project ID. A fork must create its own Site and storage, preserve the `DB` and `BUCKET` bindings, and use its own runtime configuration. Never expose the Worker directly while trusting caller-supplied platform identity headers. See [SECURITY.md](SECURITY.md), [Compliance-Spec.md](Compliance-Spec.md), [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+The source distribution omits the original Site project ID. A fork must create its own Site and storage, preserve the `DB` and `BUCKET` bindings, and use its own runtime configuration. Never expose the Worker directly while trusting caller-supplied platform identity headers. See [SECURITY.md](SECURITY.md) and [Compliance-Spec.md](Compliance-Spec.md).
+
+## License
+
+The original Between application code is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). The OpenAI starter, shadcn stylesheet and other third-party components retain their own licenses. See [NOTICE.md](NOTICE.md).
 

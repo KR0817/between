@@ -6,7 +6,7 @@ Date: 2026-10-30. Owner: Xinbo Yu. Public contact: glah1005@163.com.
 
 Preserve two-person chat and transfers. Add platform authentication followed by a separate operator-reviewed identity record, privacy acceptance, deletion, private complaints and operator review. No identity provider is configured. Platform login is not legal real-name verification; pending users cannot communicate. Manual approval requires an actual verification method and an external evidence reference, not a self-declared name. Legal adequacy of the operator's verification procedure remains an operational prerequisite. Do not collect identity-document images in this app.
 
-Publish the source under MIT to KR0817/between. Preserve third-party notices. Publish an independently sanitized source snapshot, without local records, credentials, build caches or production database state. Preserve the existing public Site audience; endpoints enforce identity and consent.
+Publish the original application code under MITNC-1.0 to KR0817/between. Preserve third-party notices. Publish an independently sanitized source snapshot, without local records, credentials, build caches or production database state. Preserve the existing public Site audience; endpoints enforce identity and consent.
 
 ## API contract
 
@@ -40,4 +40,4 @@ Complaint contents: 30 days after resolution, capped at 180 days since receipt. 
 3. A member closes a room immediately; after maintenance the corresponding local D1 rows and R2 keys are absent. A delayed upload cannot resurrect a deleted room. Failed deletion is retryable; expiry works without visitor traffic through the configured scheduler.
 4. Complaints have unguessable receipts, rate bounds, operator replies, optional room closure, private lookup and documented expiry.
 5. Production build and TypeScript pass. Visually inspect desktop/mobile primary and governance flows when the browser runtime permits.
-6. Scan the exact open-source snapshot for secrets, local paths/data and license completeness before publishing. Verify public repository and deployed version. Real external identity verification and legal compliance are not established by synthetic tests.
+6. Scan the exact public snapshot for secrets, local paths/data and license completeness before publishing. Verify public repository and deployed version. Real external identity verification and legal compliance are not established by synthetic tests.
